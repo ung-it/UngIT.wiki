@@ -6,5 +6,5 @@ This project will chart the dissemination of existing leisure and identify comme
 ## Proof of Concept
 The project is to be developed as a “Proof of Concept"; and will give difficulties regarding universal design, representing the correct data without excluding any parts of the target audience, creating a social network and gathering all the data that is available in one portal. Thus the project requires the group to do a lot of research and user testing. Also the project requires the group to talk to the providers and different user groups of leisure activities to gather requirements. The impact of this project is that the activity providers get one common channel for advertising leisure activities. Children with special needs and their parents get one instead of many channels to find activities. Thus the primary function of the project is to create a common portal for leisure activities.
 
-# Requirements
+## Requirements
 Application requirements is not given explicitly by customer, and is to be defined through workshops with users and providers. Note that developing a common database for all the leisure activity providers and their activities is not part of the project, but the web portal needs to handle the possibility of a connection to this sort of database.  
