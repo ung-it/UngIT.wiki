@@ -1,4 +1,4 @@
-#![Logo](https://github.com/ung-it/UngIT/blob/dev/assets/images/logoSmall.png)
+#![Logo](http://folk.ntnu.no/thomawol/Wiki%20resources/logoSmall.png)
 **Skalvi.no** is a modern web portal product developed under the project Ung IT[Ung IT], that addresses the problem 
 
 >“Children with special needs often have difficulties finding and getting involved in leisure activities outside school”. 
