@@ -1,17 +1,21 @@
 #![Logo](https://github.com/ung-it/UngIT/blob/dev/assets/images/logoSmall.png)
-**Skalvi.no** is a modern web portal project, that addresses the problem 
+**Skalvi.no** is a modern web portal product developed under the project Ung IT[Ung IT], that addresses the problem 
 
 >“Children with special needs often have difficulties finding and getting involved in leisure activities outside school”. 
 
 The web portal is primarily for children with special needs between the age 10 to 15 years old. The activities that will be hosted on the web portal is within the region Trondheim Municipality.
+
+The project is developed by a group of Bachelor Informatics students at NTNU (Norwegian University of Science and Technology), as a bachelors thesis on behalf of Sintef Digital[Sintef] and Trondheim Municipality[Trondheim], 
    
 ## Resources
 
-* [Introduction](https://)
+* [Ung IT](http://www.sintef.no/prosjekter/ungit/)
+* [Sintef](http://www.sintef.no/en/information-and-communication-technology-ict/)
+* [Trondheim](https://www.trondheim.kommune.no/kommuneweb2/)
 
 ### Translations (Unofficial)
 
-* [lang](wiki/page/file.html)
+* [Norsk](wiki/page/file.html)
 
 ## Technologies
 
