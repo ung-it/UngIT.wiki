@@ -1,5 +1,4 @@
-**Description**
-UngIT is a project that addresses the problem “Children with special needs often have difficulties finding and getting involved in leisure activities outside school”. The task given is to develop an activity portal for children with special needs between the age 10 to 15 years old. The project customer is SINTEF Digital and Trondheim Municipality, and the customer wants a web-based portal for allowing children with special needs to search for, find and join leisure activities.
+**UngIT** is a project that addresses the problem “Children with special needs often have difficulties finding and getting involved in leisure activities outside school”. The task given is to develop an activity portal for children with special needs between the age 10 to 15 years old. The project customer is SINTEF Digital and Trondheim Municipality, and the customer wants a web-based portal for allowing children with special needs to search for, find and join leisure activities.
 
 ## Idea
 This project will chart the dissemination of existing leisure and identify commercially available welfare technological solutions so that children with disabilities can easier participate in, and master leisure activities. The activities are intended to support the individual habilitation and rehabilitation processes 
