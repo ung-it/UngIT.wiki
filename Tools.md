@@ -1,5 +1,4 @@
-# Tools
-This page will describe the different tools and technologies that are used to develop skalvi.no
+**Tools** This page will describe the different tools and technologies that are used to develop skalvi.no
 Tools such as languages, platforms, frameworks, libraries, etc. will be describe next.
 
 ## Project Platform
