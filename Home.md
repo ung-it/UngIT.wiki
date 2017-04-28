@@ -1,5 +1,6 @@
-#![Logo](http://folk.ntnu.no/thomawol/Wiki%20resources/logoSmall.png)
-**Skalvi.no** is a modern web portal product developed under the project Ung IT[Ung IT], that addresses the problem 
+![Logo](http://folk.ntnu.no/thomawol/Wiki%20resources/logoSmall.png)
+
+**Skalvi.no** is a modern web portal product developed under the project Ung IT[Ung IT], that addresses the problem:
 
 >“Children with special needs often have difficulties finding and getting involved in leisure activities outside school”. 
 
@@ -25,20 +26,21 @@ The project is developed by a group of Bachelor Informatics students at NTNU (No
 
 ## Installing and Contributions
 
-###How to setup project
+### How to setup project
 
 1. Clone/Download project
 2. Open terminal in project folder and type: `npm install`
 
-###How to run server
+### How to run server
 
 1. Navigate to project folder in terminal
 2. (To be done when this functionality is implemented in the package.json file) Run `node run build:production` to build the production React bundle. 
-3. Be sure to activate your virtual environment at this point. If not, all dependencies will be installed at an OS-level, which is not recommended. With virtualenvwrapper this is achevied with `workon <ENV_NAME>`. If the virtual environment is not activated, the Python executable will be symlinked to the OS-level Python, and not the one isolated in the virtual environment. 
-4. To start django-server type: `python manage.py runserver`
-5. Navigate to "localhost:8000" in a browser
+3. Be sure to activate your virtual environment at this point. If not, all dependencies will be installed at an OS-level, which is not recommended. With virtualenvwrapper this is achevied with `workon <ENV_NAME>`. If the virtual environment is not activated, the Python executable will be symlinked to the OS-level Python, and not the one isolated in the virtual environment.
+4. Run (only required the first time): `pip install -r py-requirements.txt`
+5. To start django-server type: `python manage.py runserver`
+6. Navigate to "localhost:8000" in a browser
 
-###Local Development
+### Local Development
 Browsers enforce strict security permissions to prevent you from reading files out of the local file system. To develop locally, you must run a local web server. Luckily all you need to do, to be able to develop locally is already in the project source code. All you need to do is the following; 
 
 *NB: All the below steps assumes the virtual environment to be activated. Why? See step 2 above*
