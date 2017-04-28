@@ -27,9 +27,10 @@
 
 1. Navigate to project folder in terminal
 2. (To be done when this functionallity is implemented in the package.json file) Run `node run build:production` to build the production React bundle. 
-3. Be sure to activate your virtual environment at this point. If not, all dependencies will be installed at an OS-level, which is not recommended. With virtualenvwrapper this is achevied with `workon <ENV_NAME>`. If the virtual environment is not activated, the Python executable will be symlinked to the OS-level Python, and not the one isolated in the virtual environment. 
-4. To start django-server type: `python manage.py runserver`
-5. Navigate to "localhost:8000" in a browser
+3. Be sure to activate your virtual environment at this point. If not, all dependencies will be installed at an OS-level, which is not recommended. With virtualenvwrapper this is achevied with `workon <ENV_NAME>`. If the virtual environment is not activated, the Python executable will be symlinked to the OS-level Python, and not the one isolated in the virtual environment.
+4. Run (only required the first time): `pip install -r py-requirements.txt`
+5. To start django-server type: `python manage.py runserver`
+6. Navigate to "localhost:8000" in a browser
 
 ***
 
