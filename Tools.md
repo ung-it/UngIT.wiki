@@ -1,6 +1,3 @@
-Tools
-=====
-
 The following section will contain information about all tools used in this project, including tools for project management, communication, document sharing and product development.
 
 Project Management and Communication
