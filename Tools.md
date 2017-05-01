@@ -85,6 +85,10 @@ The group choose to use Amazon Elastic Compute Cloud (denoted as EC2) . It is a 
 
 The group chose to use Nginx as a reverse proxy and load balance between the EC2 instance and the web portal application. The use of reverse proxy can hide the existence of an origin server, and to reduce the stress-load on the web portal. The group decided to use Nginx instead of e.g. Apache2, because the member who was main responsible for the back end had prior experience with Nginx.
 
+### uWSGI
+
+uWSGI is a deployment option on servers like Nginx, and aims at full stack developing for building hosting services. WSGI stands for Web Server Gateway Interface. The reason uWSGI was used in this project is because “A traditional web server does not understand or have any way to run Python applications.” - Thus the group decided to use uWSGI because it can communicate with Nginx and the python application. Nginx takes the user request, passes it to uWSGI, which then passes the request to the application through Unix ports and then get the response from the application, gives it to Nginx which sends the response to the user. Thus, by using Nginx and uWSGI, the application gains more speed and faster responses for the users. The group decided to go with uWSGI instead of e.g gunicorn, because uWSGI is easier to get started with, allows for easier and more configuration and its speed.
+
 ### Python
 
 The group chose to use Python as programming language for the server side of the web portal, because it is a one of the most common programming languages , thus Python meets the requirement for making the product easy to further develop for a new group. It is a simple programing language, and many know it in advance. Python is a programming language that integrates with many other programming languages like Java with Jython or C with CPython. Python also has a huge community and frameworks, such as Django for web devolpment.
